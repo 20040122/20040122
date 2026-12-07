@@ -9,6 +9,3 @@
     <b> 🧑‍🎓 PhD · 💻 Vibe Coding · 🛠️ DEBUG</b>
   </p>
 </div>
-
-# About Me
-- Blog： [230](https://zcm230.top/)
