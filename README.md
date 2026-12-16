@@ -6,6 +6,6 @@
     Hey, I'm 230（张长明）
   </h1>
   <p align="center">
-    <b> 🧑‍🎓 PhD · 💻 Vibe Coding · 🛠️ DEBUG</b>
+    <b> 🧑‍🎓 PhD · 💻 Vibe Coder · 🛠️ DEBUG</b>
   </p>
 </div>
